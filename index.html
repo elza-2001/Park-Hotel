@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <script src="https://kit.fontawesome.com/aad47375d5.js" crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="styles/style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+        <link rel="icon" href="favicon.ico" type="image/x-icon">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Park Hotel</title>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <a href="#about_us">О НАС</a>
+                <a href="#entertainment">РАЗВЛЕЧЕНИЯ</a>
+                <a href="#apartments">АПАРТАМЕНТЫ</a>
+            </nav>
+        </header>
+        <main>
+            <section class="park-hotel">
+                <div class="wrapper">
+                    <h1>Парк-отель</h1>
+                    <p>Место, где вы сможете забыть о городе и воссоединиться с природой</p>
+                    <a href="#booking">Забронировать</a>
+                    <a href="#booking" class="arrow"></a>
+                </div>
+            </section>
+            <section class="about-us" id="about_us">
+                <div class="wrapper">
+                    <img src="img/lake.jpg" alt="Озеро">
+                    <h2>О нас</h2>
+                    <p class="text">Наш отель расположен на Онежском озере и окружен сосновым лесом. В озере можно купаться, плавать на лодке и рыбачить. На территории отеля есть много развлечений, живописных мест, где вы хорошо проведете время.</p>
+                </div>
+            </section>
+            <section class="entertainments" id="entertainment">
+                <div class="wrapper">
+                    <h2>Развлечения</h2>
+                    <p class="text">На территории парка множество семейных развлечений на любой вкус</p>
+                    <article class="entertainment-type">
+                        <i class="fa-solid fa-hot-tub-person"></i>
+                        <h3>Баня</h3>
+                        <p>В нашем Парк-отеле вы сможете посетить настоящую Русскую баню, отдохнуть в специальной комнате, искупаться в бассейне или озере</p>
+                    </article
+                    ><article class="entertainment-type">
+                        <i class="fa-solid fa-fish"></i>
+                        <h3>Рыбалка</h3>
+                        <p>На Онежском озере вы сможете насладиться рыбалкой в окружении леса круглый год. Мы обеспечим вас всем необходимым снаряжением</p>
+                    </article
+                    ><article class="entertainment-type">
+                        <i class="fa-solid fa-person-biking"></i>
+                        <h3>Спорт</h3>
+                        <p>В парке есть несколько спортивных площадок для детей и взрослых. Здесь вы можете арендовать велосипеды, лодку и многое другое</p>
+                    </article>
+                </div>
+            </section>
+            <section class="apartments" id="apartments">
+                <div class="wrapper">
+                    <h2>Наши апартаменты</h2>
+                    <p class="text">Для создания интерьеров мы используем только экологичные материалы</p>
+                    <article class="apartment-type">
+                        <img src="img/hotel.jpg" alt="Номер в отеле">
+                        <h3>Отель</h3>
+                        <p>10 двойных номеров и 5 номеров на троих с видом на озеро и лес. Завтрак, обед и ужин, а также ежедневная уборка номеров включены в стоимость.</p>
+                    </article
+                    ><article class="apartment-type vip">
+                        <img src="img/cottage.jpg" alt="Интерьер коттеджа">
+                        <h3>Коттедж</h3>
+                        <p>5 шестиместных коттеджей с террасой, сауной, местом для мангала и видом на озеро. Вы можете готовить на собственной кухне или заказывать еду из ресторана.</p>
+                    </article
+                    ><article class="apartment-type">
+                        <img src="img/townhouse.jpg" alt="Интерьер таунхауса">
+                        <h3>Таунхаус</h3>
+                        <p>5 четырехместных аппартаментов с индивидуальной террасой и видом на озеро. Вы можете готовить на собственной кухне или заказывать еду из ресторана.</p>
+                    </article>
+                </div>    
+            </section>
+            <section class="booking-section" id="booking">
+                <div class="wrapper">
+                    <form>
+                        <h2>Забронируйте апартаменты</h2>
+                        <p class="text">Напишите, в какие дни вы хотите к нам приехать и запланируйте отдых в Парк-отеле</p>
+                        <label class="user-label" for="userEmail">E-mail</label>
+                        <input class="user-input" type="email" name="email" id="userEmail" placeholder="Ваш e-mail">
+                        <label class="user-label" for="userName">Имя</label>
+                        <input class="user-input" type="text" name="name" id="userName" placeholder="Ваше полное имя">
+                        <p>Выберите тип апартаментов</p>
+                        <div>
+                            <input type="radio" name="apartments" value="hotel" id="hotel" checked>
+                            <label class="option" for="hotel">Отель</label>
+                        </div>
+                        <div>
+                            <input type="radio" name="apartments" value="cottage" id="cottage">
+                            <label class="option" for="cottage">Коттедж</label>
+                        </div>
+                        <div>
+                            <input type="radio" name="apartments" value="townhous" id="townhouse">
+                            <label class="option" for="townhouse">Таунхаус</label>
+                        </div>
+                        <input class="booking-button" type="submit" value="Забронировать апартаменты">
+                    </form>
+                </div>    
+            </section>
+            <a href="#" class="page-up"></a>
+        </main>
+        <footer>
+            <h3>Парк-отель</h3>
+            <nav>
+                <a href="#about_us">О НАС</a>
+                <a href="#entertainment">РАЗВЛЕЧЕНИЯ</a>
+                <a href="#apartments">АПАРТАМЕНТЫ</a>
+            </nav>
+            <div class="networks">
+                <a href="https://vk.com"><i class="fa-brands fa-vk"></i></a>
+                <a href="https://web.whatsapp.com"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://web.telegram.org/k/"><i class="fa-brands fa-telegram"></i></a>
+                <a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </footer>
+    </body>
+</html>
